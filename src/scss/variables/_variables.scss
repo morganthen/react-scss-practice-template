@@ -1,0 +1,30 @@
+:root {
+  --bg: #EAE0D2;
+  --surface: #ffffff;
+  --text: #2D2D2D;
+  --text-h: #2D2D2D;
+  --border: #D7C9AE;
+  --input-bg: #ffffff;
+  --input-border: #D7C9AE;
+  --accent: #A68763;
+  --accent-bg: rgba(166, 135, 99, 0.1);
+  --accent-border: rgba(166, 135, 99, 0.4);
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px,
+    rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+}
+
+// @media (prefers-color-scheme: dark) {
+//   :root {
+//     --bg: #2D2D2D;
+//     --surface: #3a3a3a;
+//     --text: #EAE0D2;
+//     --text-h: #ffffff;
+//     --border: #A68763;
+//     --input-bg: #3a3a3a;
+//     --input-border: #A68763;
+//     --accent: #D7C9AE;
+//     --accent-bg: rgba(215, 201, 174, 0.15);
+//     --accent-border: rgba(215, 201, 174, 0.5);
+//   }
+// }
