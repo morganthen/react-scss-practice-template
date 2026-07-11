@@ -2,7 +2,7 @@
 
 A Vite + React starter wired for fast "faux full-stack" practice. Router pre-installed, json-server pre-configured, SCSS with a warm neutral palette.
 
-Built from [Alex Baulderstone's react-scss-template](https://github.com/abaulderstone/react-scss-template) and adapted to fit my personal workflow and learning style. I'll keep tweaking it as I figure out what makes me fastest.
+Built from [Alex Baulderstone's react-scss-template](https://github.com/nology-tech/react-scss-template) and adapted to fit my personal workflow and learning style. I'll keep tweaking it as I figure out what makes me fastest.
 
 ## Stack
 
